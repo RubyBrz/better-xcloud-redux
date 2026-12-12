@@ -1,0 +1,44 @@
+name: Publish release
+
+# When a tag/release such as v1.1 is created, the .user.js and .meta.js are attached (the release is created if it does not exist)
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check that versions match
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          HEADER=$(grep -m1 -E '^// @version' better-xcloud-redux.user.js | awk '{print $3}')
+          CODE=$(grep -m1 -oE 'var SCRIPT_VERSION = "[^"]+"' better-xcloud-redux.user.js | cut -d'"' -f2)
+          echo "tag=$TAG  @version=$HEADER  SCRIPT_VERSION=$CODE"
+          if [ "$TAG" != "$HEADER" ] || [ "$TAG" != "$CODE" ]; then
+            echo "::error::The tag, @version and SCRIPT_VERSION must be identical."
+            exit 1
+          fi
+
+      - name: Generate meta.js (header only)
+        run: sed -n '/==UserScript==/,/==\/UserScript==/p' better-xcloud-redux.user.js > better-xcloud-redux.meta.js
+
+      - name: Create the release or attach the files
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # If the release already exists (created from the web), just attach the files
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" \
+              better-xcloud-redux.user.js better-xcloud-redux.meta.js --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" \
+              better-xcloud-redux.user.js better-xcloud-redux.meta.js \
+              --title "Better xCloud Redux $GITHUB_REF_NAME" \
+              --generate-notes
+          fi

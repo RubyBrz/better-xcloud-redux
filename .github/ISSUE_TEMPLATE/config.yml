@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Original Better xCloud (redphx)
+    url: https://github.com/redphx/better-xcloud
+    about: Bugs in the original script (not Redux) belong in the original repository.
