@@ -1,5 +1,28 @@
 # Changelog
 
+## [1.1] - 2026-12-13
+
+### Fixes
+- "Bypass region restriction" (Experimental) has been reworked: enable it, select the country, restart with the highlighted button, then sign out of Xbox and sign back in. Tested only from a country where xCloud is not blocked, so results may vary. Report problems in Issues (see the release notes for what to include).
+- Volume control: fixed the game launching with no sound.
+- Region selector: you can now choose your region from the Xbox home page without being in a game.
+- Stats bar: fixed it sometimes disappearing and requiring a page refresh.
+- "Ctrl+Shift+B" tooltip: fixed it disappearing when entering a game.
+- Other minor fixes and improvements.
+
+### Changes
+- Removed the "Controller-friendly UI" option.
+- The "Ctrl+Shift+B" tooltip now only appears when using the keyboard.
+- "Volume control" is now off by default.
+- Improved script compatibility on mobile browsers.
+
+### Added
+- Android apps (APK) for the Normal and Lite versions.
+- Lite version (script and APK) with lighter defaults for low-end devices.
+- "Edit touch controls" (beta): resize and reposition each on-screen button.
+- "Camera control without right stick": move the camera by swiping the screen.
+- Better optimization of on-screen controls, the stats bar and the loading screens.
+
 ## 1.0
 First public release. Based on Better xCloud v6.7.13 (redphx).
 
