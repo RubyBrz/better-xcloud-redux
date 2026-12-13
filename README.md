@@ -20,6 +20,10 @@ An **unofficial, non-profit** alternative to [Better xCloud](https://github.com/
 - Better language support.
 - Shortcut to open the panel while playing.
 - Repositioned stats bar with an improved design.
+- **Lite version** with lighter defaults for low-end devices.
+- **Android apps (APK)** for the Normal and Lite versions.
+- Customizable on-screen touch controls (beta): resize and reposition each button with "Edit touch controls".
+- "Camera control without right stick": swipe the screen to move the camera, like in mobile games.
 - And more: the rest of Better xCloud v6.7.13's features are still included.
 
 <table>
@@ -35,25 +39,49 @@ An **unofficial, non-profit** alternative to [Better xCloud](https://github.com/
 
 ## Installation
 
-1. Install a userscript manager in your browser, such as [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
-2. Open the install link and confirm:
+### Userscript (browser)
 
-   **[Install Better xCloud Redux](https://github.com/RubyBrz/better-xcloud-redux/releases/latest/download/better-xcloud-redux.user.js)**
+1. Install a userscript manager in your browser, such as [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
+2. Open one of the install links and confirm:
+
+   - **[Install Better xCloud Redux](https://github.com/RubyBrz/better-xcloud-redux/releases/latest/download/better-xcloud-redux.user.js)** (Standard)
+   - **[Install Better xCloud Redux Lite](https://github.com/RubyBrz/better-xcloud-redux/releases/latest/download/better-xcloud-redux-lite.user.js)** (Lite)
 
 3. Go to [play.xbox.com](https://play.xbox.com) and look for the **BX** button to open the settings.
 
 > [!WARNING]
 > If you have the original Better xCloud installed, **disable it** while using this script. Running both at the same time causes conflicts.
+>
+> Install **only one** of Standard or Lite. Running both at the same time also causes conflicts.
+
+### Android app (APK)
+
+1. Download the APK from the [latest release](https://github.com/RubyBrz/better-xcloud-redux/releases/latest) (Assets section):
+   - **Normal:** `better-xcloud-redux-android-v1_1.apk`
+   - **Lite:** `better-xcloud-lite-android-v1_1.apk`
+2. Open the file and install it. You may need to allow installing apps from unknown sources.
+3. Open the app. It already includes the script, so you don't need a browser or a userscript manager.
+
+The Normal and Lite apps can be installed at the same time.
+
+## Normal vs Lite
+
+- **Lite defaults (script and APK):** no game art or rocket animation on the loading screen, the Xbox splash video is skipped, and blur effects are removed.
+- **Lite APK only:** includes only Spanish, Portuguese (Brazil), Japanese, Simplified Chinese and Traditional Chinese, and only the loading animation without "XBOX". Smaller app size.
+- All features are the same in both versions.
 
 ## Updates
 
 - When a new version is available, the settings icon shows an animated **download arrow**. Clicking it opens the [latest release page](https://github.com/RubyBrz/better-xcloud-redux/releases/latest) on GitHub, where you can download the update.
 - Your userscript manager can also update the script on its own (the script declares an `@updateURL`).
+- **Android app:** updates are not automatic. Download the new APK from the [latest release](https://github.com/RubyBrz/better-xcloud-redux/releases/latest) and install it over the current one.
 - Technical note: `play.xbox.com` blocks connections to GitHub through its Content Security Policy (CSP), so the in-page notice may not appear there. Your userscript manager's own update check still works, and you can also watch the [Releases](https://github.com/RubyBrz/better-xcloud-redux/releases) page.
 
 ## Reporting issues
 
-Open an [issue](https://github.com/RubyBrz/better-xcloud-redux/issues) with your browser, device, script version and, if possible, the console errors (F12).
+Open an [issue](https://github.com/RubyBrz/better-xcloud-redux/issues) with your browser (or the APK type, Normal or Lite), device, script version and, if possible, the console errors (F12).
+
+Please **do not attach log files, tokens, or screenshots of the "Payload" or "Response" tabs**: they can contain private account data.
 
 ## Credits
 
