@@ -28,12 +28,19 @@ An **unofficial, non-profit** alternative to [Better xCloud](https://github.com/
 
 <table>
   <tr>
-    <td valign="top"><img width="400" alt="1" src="docs/img/1.jpeg" /></td>
     <td valign="top"><img width="400" alt="2" src="docs/img/2.jpeg" /></td>
+    <td valign="top"><img width="400" alt="7" src="docs/img/7.jpeg" /></td>
+  </tr>
+  <tr>
+    <td valign="top"><img width="400" alt="4" src="docs/img/4.jpeg" /></td>
+    <td valign="top"><img width="400" alt="1" src="docs/img/1.jpeg" /></td>
   </tr>
   <tr>
     <td valign="top"><img width="400" alt="3" src="docs/img/3.jpeg" /></td>
-    <td valign="top"><img width="400" alt="4" src="docs/img/4.jpeg" /></td>
+    <td valign="top"><img width="400" alt="6" src="docs/img/6.jpeg" /></td>
+  </tr>
+  <tr>
+    <td valign="top"><img width="400" alt="5" src="docs/img/5.jpeg" /></td>
   </tr>
 </table>
 
