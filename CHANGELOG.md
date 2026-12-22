@@ -1,5 +1,26 @@
 # Changelog
 
+## [1.2] - 2026-12-22
+
+### Fixes
+- "Bypass region restriction" (test): another solution was tried. Tested only from a country where xCloud is not blocked.
+- Custom touch controls: you can now navigate the Xbox dashboard and exit the stream as usual.
+- Reduced control delay: sticks and triggers are more responsive.
+- Fixed irregular memory usage with "Emulate controller with keyboard and mouse".
+- Fixed "Prevent resolution drops".
+- Fixed some untranslated text, plus other minor fixes and improvements.
+
+### Added
+- Themes: Liquid Glass (iOS 26), NVIDIA GeForce Experience and SteamDeck/OS.
+- Upload your own video as the loading animation.
+- Sound notification when the game starts.
+- Option for less powerful devices.
+- "Reduce UI animations" and more stats bar options.
+- Remote Play userscript and APK.
+
+### Removed
+- Lite version.
+
 ## [1.1] - 2026-12-13
 
 ### Fixes

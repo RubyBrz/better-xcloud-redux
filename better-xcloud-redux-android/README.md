@@ -3,6 +3,23 @@
 App mínima (Expo / React Native) que abre `play.xbox.com` en un WebView e inyecta
 tu script **antes** de que cargue la página (como `@run-at document-start`).
 
+## Cambios v1.2 (script 1.2 / app 1.2.0)
+
+- Opción Liquid Glass (iOS 26) en Ajustes > UI: cápsulas, avisos, panel de ajustes, botones, listas y diálogos de teclado y ratón.
+- **Modo ahorro** (Ajustes > Global, bajo "Sugerir ajustes"): un botón que baja a 720p, perfil de códec más bajo, sin Clarity Boost ni filtros de color, sin vidrio/cursor/animaciones, sin arte ni cohete en la carga y sin blur en las stats. Muestra la lista de cambios antes de aplicar y tiene "Deshacer modo ahorro".
+- Corregido: con Liquid Glass activado las listas desplegables no respondían al toque.
+- Barra de estadísticas con 7 diseños, orientación, etiquetas, bordes, color de acento, señal de ping y desenfoque configurables.
+- La barra de estadísticas se mueve al instante al arrastrarla.
+- Videos propios para la pantalla de carga (botón +), con aviso de duración y de peso.
+- Corregida la recarga automática en las páginas /stream/.
+- Con Liquid Glass activado, la pantalla de carga de la sesión se ve en una tarjeta de vidrio y la barra de progreso tiene degradado verde.
+- Liquid Glass: pantalla de carga rediseñada (texto centrado, botón de tiempo extra y barra debajo), mismo material que el panel de ajustes en la tarjeta y las cápsulas, y el botón Xbox del sitio ya no se ve bajo la cápsula.
+- Liquid Glass: la cápsula superior se oculta al abrir la guía sobre la pantalla de carga, se quita el recuadro cuadrado que se veía detrás del panel, la tarjeta de carga y la cápsula son más transparentes y el degradado oscuro del arte de fondo es mucho más suave.
+- El aviso "¡Juego listo!" se prepara durante la carga y sale en cuanto el servidor responde (sin desenfoque, mucho más ligero).
+- Nuevo: aviso con sonido (y notificación si la página está en segundo plano) cuando termina la cola, con volumen ajustable en Ajustes > Pantalla de carga.
+- La batería de la barra de estadísticas ahora muestra ⚡ al cargar (reloj y batería se activan en Ajustes > Estadísticas).
+- Liquid Glass (inicio): ahora también cubre el menú de Estado, el panel de ayuda, el selector de planes de Game Pass, los diálogos, las páginas de la guía (Saltar, Amigos, Chat, Perfil) y la cabecera del perfil.
+
 ## Variantes
 - **Normal** — `com.rubybrz.betterxcloudredux` (script ~1 MB).
 - **Lite** — `com.rubybrz.betterxcloudredux.lite` (script ~0,75 MB, sin videos de arranque, sin blur, sin
@@ -42,3 +59,12 @@ Botones normales de la página (no el canvas de xCloud), conectados a un mando v
   el control deslizante (sin selección = todos). El diseño se guarda en `BetterXcloud.TouchLayout.v1`.
 - Con el control propio activo se apaga el renderizador táctil de xCloud (menos GPU).
 - Se quitó la opción "Interfaz para mando" (`ui.controllerFriendly`) de ajustes y traducciones.
+
+## Cambios v1.1.1 (arreglos)
+- **Eludir restricción regional (web nueva)**: antes no hacía nada porque `play.xbox.com` decide el país en el servidor.
+  Ahora el script pone la cookie `territory` con el país elegido (BR/JP/KR/PL/US) y recarga una vez.
+- **Evitar bajadas de resolución (Remote Play y nube)**: en la web nueva los parches al código de xCloud no se aplican,
+  por eso la opción no hacía nada. Ahora limita el *decode time* visible para la página a 8 ms
+  (`requestVideoFrameCallback` + `getStats`). Es opcional: Ajustes › Stream › Evitar bajadas de resolución (y recargar).
+- El botón atrás también protege las sesiones de Remote Play (`/launch/`).
+- `versionCode` 3 para poder instalar encima de la versión anterior.

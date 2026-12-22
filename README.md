@@ -14,16 +14,16 @@ An **unofficial, non-profit** alternative to [Better xCloud](https://github.com/
 ## Features
 
 - Compatible with the new Xbox interface.
-- Selectable loading animations (original xCloud, without "XBOX", and with "XBOX").
+- Three themes for the new interface: **Liquid Glass** (iOS 26 style), **NVIDIA GeForce Experience** and **SteamDeck/OS**. They work best on PCs and tablets.
+- Selectable loading animations (original xCloud, without "XBOX", with "XBOX"), or upload your own video.
+- Sound notification when your game is ready.
+- Option for less powerful devices and "Reduce UI animations".
 - Improved mouse & keyboard to controller emulation for racing games.
-- Redesigned interface.
-- Better language support.
+- Customizable stats bar with more options.
+- Customizable on-screen touch controls (beta) and camera control without right stick.
 - Shortcut to open the panel while playing.
-- Repositioned stats bar with an improved design.
-- **Lite version** with lighter defaults for low-end devices.
-- **Android apps (APK)** for the Normal and Lite versions.
-- Customizable on-screen touch controls (beta): resize and reposition each button with "Edit touch controls".
-- "Camera control without right stick": swipe the screen to move the camera, like in mobile games.
+- Better language support.
+- **Remote Play edition** (userscript and APK) that takes you straight to Remote Play.
 - And more: the rest of Better xCloud v6.7.13's features are still included.
 
 <table>
@@ -45,30 +45,25 @@ An **unofficial, non-profit** alternative to [Better xCloud](https://github.com/
 2. Open one of the install links and confirm:
 
    - **[Install Better xCloud Redux](https://github.com/RubyBrz/better-xcloud-redux/releases/latest/download/better-xcloud-redux.user.js)** (Standard)
-   - **[Install Better xCloud Redux Lite](https://github.com/RubyBrz/better-xcloud-redux/releases/latest/download/better-xcloud-redux-lite.user.js)** (Lite)
+   - **[Install Better xCloud Redux Remote Play](https://github.com/RubyBrz/better-xcloud-redux/releases/latest/download/better-xcloud-redux-remoteplay.user.js)** (Remote Play only)
 
-3. Go to [play.xbox.com](https://play.xbox.com) and look for the **BX** button to open the settings.
+3. Go to [play.xbox.com](https://play.xbox.com) and look for the **BX** button to open the settings. With the Remote Play script, log in, wait 3-5 seconds and you will be redirected to Remote Play.
 
 > [!WARNING]
-> If you have the original Better xCloud installed, **disable it** while using this script. Running both at the same time causes conflicts.
->
-> Install **only one** of Standard or Lite. Running both at the same time also causes conflicts.
+> Install **only one** of the two scripts, and **disable** the original Better xCloud if you have it. Running more than one at the same time causes conflicts.
 
 ### Android app (APK)
 
 1. Download the APK from the [latest release](https://github.com/RubyBrz/better-xcloud-redux/releases/latest) (Assets section):
-   - **Normal:** `better-xcloud-redux-android-v1_1.apk`
-   - **Lite:** `better-xcloud-lite-android-v1_1.apk`
+   - **Standard:** `better-xcloud-redux-android-v1_2.apk`
+   - **Remote Play:** `better-xcloud-redux-remoteplay.apk`
 2. Open the file and install it. You may need to allow installing apps from unknown sources.
 3. Open the app. It already includes the script, so you don't need a browser or a userscript manager.
 
-The Normal and Lite apps can be installed at the same time.
+Both apps can be installed at the same time.
 
-## Normal vs Lite
-
-- **Lite defaults (script and APK):** no game art or rocket animation on the loading screen, the Xbox splash video is skipped, and blur effects are removed.
-- **Lite APK only:** includes only Spanish, Portuguese (Brazil), Japanese, Simplified Chinese and Traditional Chinese, and only the loading animation without "XBOX". Smaller app size.
-- All features are the same in both versions.
+> [!NOTE]
+> The **Lite** version was discontinued in v1.2. If you used it, install the Standard version and turn on the option for less powerful devices.
 
 ## Updates
 
@@ -79,7 +74,7 @@ The Normal and Lite apps can be installed at the same time.
 
 ## Reporting issues
 
-Open an [issue](https://github.com/RubyBrz/better-xcloud-redux/issues) with your browser (or the APK type, Normal or Lite), device, script version and, if possible, the console errors (F12).
+Open an [issue](https://github.com/RubyBrz/better-xcloud-redux/issues) with your browser (or the APK: Standard or Remote Play), device, script version and, if possible, the console errors (F12).
 
 Please **do not attach log files, tokens, or screenshots of the "Payload" or "Response" tabs**: they can contain private account data.
 
