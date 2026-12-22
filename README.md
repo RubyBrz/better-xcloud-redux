@@ -26,23 +26,13 @@ An **unofficial, non-profit** alternative to [Better xCloud](https://github.com/
 - **Remote Play edition** (userscript and APK) that takes you straight to Remote Play.
 - And more: the rest of Better xCloud v6.7.13's features are still included.
 
-<table>
-  <tr>
-    <td valign="top"><img width="400" alt="2" src="docs/img/2.jpeg" /></td>
-    <td valign="top"><img width="400" alt="7" src="docs/img/7.jpeg" /></td>
-  </tr>
-  <tr>
-    <td valign="top"><img width="400" alt="4" src="docs/img/4.jpeg" /></td>
-    <td valign="top"><img width="400" alt="1" src="docs/img/1.jpeg" /></td>
-  </tr>
-  <tr>
-    <td valign="top"><img width="400" alt="3" src="docs/img/3.jpeg" /></td>
-    <td valign="top"><img width="400" alt="6" src="docs/img/6.jpeg" /></td>
-  </tr>
-  <tr>
-    <td valign="top"><img width="400" alt="5" src="docs/img/5.jpeg" /></td>
-  </tr>
-</table>
+<p align="center"><img width="800" alt="2" src="docs/img/2.jpeg" /></p>
+<p align="center"><img width="800" alt="7" src="docs/img/7.jpeg" /></p>
+<p align="center"><img width="800" alt="4" src="docs/img/4.jpeg" /></p>
+<p align="center"><img width="800" alt="1" src="docs/img/1.jpeg" /></p>
+<p align="center"><img width="800" alt="6" src="docs/img/6.jpeg" /></p>
+<p align="center"><img width="800" alt="5" src="docs/img/5.jpeg" /></p>
+<p align="center"><img width="400" alt="3" src="docs/img/3.jpeg" /></p>
 
 ## Installation
 
